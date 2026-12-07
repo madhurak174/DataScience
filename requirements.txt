@@ -9,3 +9,4 @@ sentence_transformers
 numpy
 pandas
 matplotlib
+scikit-learn
